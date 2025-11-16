@@ -1,0 +1,19 @@
+{
+  "name": "the-voice-of-comman-man",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devmalviya977/blogging-website-rise-voice.git"
+  },
+  "author": "dev malviya",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/devmalviya977/blogging-website-rise-voice/issues"
+  },
+  "homepage": "https://github.com/devmalviya977/blogging-website-rise-voice#readme",
+  "description": ""
+}
